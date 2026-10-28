@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:17-0500\n"
-"PO-Revision-Date: 2026-10-19 14:17-0500\n"
+"POT-Creation-Date: 2026-10-27 14:21-0500\n"
+"PO-Revision-Date: 2026-10-27 14:21-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -262,7 +262,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Commencer"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Réglages"
@@ -278,7 +278,7 @@ msgid "Utilities"
 msgstr "Utilitaires"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Rapport Système"
 
@@ -372,7 +372,7 @@ msgstr ""
 "L'attribut « legendinline » du shortcode est obsolète. Veuillez utiliser "
 "legendstyle=\"inline\" dans votre shortcode à la place."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -382,7 +382,7 @@ msgstr ""
 "Si votre site utilise un plugin de mise en cache, vous devrez peut-être "
 "vider le cache."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -392,21 +392,21 @@ msgstr ""
 "Si votre site utilise un plugin de mise en cache, vous devrez peut-être "
 "vider le cache."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "Effacement de %1$s %2$s transitoire(s)."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Aucun transitoire %1$s n'a été détecté."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Toutes les URL de flux ICS enregistrées ont été effacées."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -415,7 +415,7 @@ msgstr ""
 "Tous les paramètres %1$s ont été réinitialisés aux valeurs par défaut et les "
 "URL ICS enregistrées ont été effacées."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -425,11 +425,11 @@ msgstr ""
 "l'authentification HTTP de base. Essayez de désactiver l'option %1$s sous "
 "l'onglet %2$s ci-dessus."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Utiliser l'ancienne méthode de demande de flux"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -445,17 +445,17 @@ msgstr ""
 "Veuillez consulter notre %4$sguide d'utilisation%5$s pour obtenir des "
 "instructions sur la manière d'obtenir votre URL de flux dynamique correcte."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Erreur : Impossible de résoudre l'adresse IP pour %1$s."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "Adresse IP résolue pour %1$s :"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -464,7 +464,7 @@ msgstr ""
 "%1$sApparence mise à jour.%2$s Vous devrez peut-être actualiser la page pour "
 "voir certaines modifications."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -472,7 +472,7 @@ msgstr ""
 "Le texte saisi dans le champ « Code court par défaut » n'est pas un code "
 "court valide et n'a pas été enregistré."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -481,11 +481,11 @@ msgstr ""
 "%1$sParamètres mis à jour.%2$s Vous devrez peut-être actualiser la page pour "
 "voir certaines modifications."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "événement du calendrier"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Échec du téléchargement de l'événement."
 
@@ -1428,7 +1428,64 @@ msgstr ""
 "Une erreur inconnue s'est produite lors de la tentative de récupération de "
 "l'URL demandée."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Afficher tous les %1$s codes courts utilisés"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"Cet utilitaire recherche dans vos pages et vos articles toutes les "
+"occurrences des shortcodes %1$s (ainsi que des blocs, si vous utilisez "
+"%2$s). Il s'avère utile si vous prévoyez d'apporter des modifications à "
+"grande échelle à vos calendriers ou si vous effectuez un audit de votre "
+"utilisation du plugin. Remarque : cet utilitaire localise uniquement les "
+"calendriers présents dans le contenu ; il ne peut pas détecter les "
+"calendriers intégrés directement dans les fichiers de votre thème."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr ""
+"Aucun shortcode (ou bloc) %1$s n'a été trouvé dans le contenu de votre site."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Vérifier à nouveau"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Titre"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Type"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Statut"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Modifier"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Voir"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Aperçu"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1436,7 +1493,7 @@ msgstr ""
 "Veuillez copier le texte suivant et l'inclure dans votre message lorsque "
 "vous envoyez un e-mail au service d'assistance."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:15-0500\n"
-"PO-Revision-Date: 2026-10-19 14:15-0500\n"
+"POT-Creation-Date: 2026-10-27 14:20-0500\n"
+"PO-Revision-Date: 2026-10-27 14:20-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: ru\n"
@@ -254,7 +254,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Начало работы"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Настройки"
@@ -270,7 +270,7 @@ msgid "Utilities"
 msgstr "Утилиты"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Системный отчет"
 
@@ -364,7 +364,7 @@ msgstr ""
 "Атрибут шорткода «legendinline» является устаревшим. Вместо него используйте "
 "в шорткоде legendstyle=\"inline\"."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -373,7 +373,7 @@ msgstr ""
 "%1$s %2$sвозобновил%3$s отображение календарей на страницах сайта. Если ваш "
 "сайт использует плагин кеширования, возможно, вам потребуется очистить кеш."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -383,21 +383,21 @@ msgstr ""
 "ваш сайт использует плагин кеширования, возможно, вам потребуется очистить "
 "кеш."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "Удалено %1$s %2$s переходных явлений."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Не обнаружено %1$s переходных процессов."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Все сохраненные URL-адреса ICS-каналов были удалены."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -406,7 +406,7 @@ msgstr ""
 "Все %1$s настройки были сброшены до значений по умолчанию, а сохраненные URL-"
 "адреса ICS-каналов были удалены."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -415,11 +415,11 @@ msgstr ""
 "URL вашего канала, похоже, содержит учетные данные HTTP Basic "
 "Authentication. Попробуйте отключить опцию %1$s на вкладке %2$s выше."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Использовать устаревший метод запроса фида"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -434,17 +434,17 @@ msgstr ""
 "будущие обновления исходного календаря. Инструкции по получению правильного "
 "URL динамического фида см. в нашем %4$sруководстве пользователя%5$s."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Ошибка: Не удалось определить IP-адрес для %1$s."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "Решенный IP-адрес для %1$s:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -453,7 +453,7 @@ msgstr ""
 "%1$sОбновлен внешний вид.%2$s Возможно, вам потребуется обновить страницу, "
 "чтобы увидеть некоторые изменения."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -461,7 +461,7 @@ msgstr ""
 "Текст, введенный в поле «Шорткод по умолчанию», не является действительным "
 "шорткодом и не был сохранен."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -470,11 +470,11 @@ msgstr ""
 "%1$sНастройки обновлены.%2$s Возможно, вам потребуется обновить страницу, "
 "чтобы увидеть некоторые изменения."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "событие календаря"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Сбой при загрузке события."
 
@@ -1398,7 +1398,64 @@ msgid ""
 "An unknown error occurred while attempting to retrieve the requested URL."
 msgstr "При попытке получить запрошенный URL произошла неизвестная ошибка."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Показать все %1$s используемые шорткоды"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"Эта утилита ищет на ваших страницах и в записях все вхождения шорткодов %1$s "
+"(а также блоков, если вы используете %2$s). Она пригодится, если вы "
+"планируете внести какие-либо крупные изменения в свои календари или "
+"проводите проверку использования плагина. Примечание: утилита находит "
+"календари только в контенте; она не может обнаружить календари, жестко "
+"запрограммированные в файлах вашей темы."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr ""
+"В контенте вашего сайта не найдено ни одного экземпляра шорткодов (или "
+"блоков) %1$s."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Проверить снова"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Заголовок"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Тип"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Статус"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Редактировать"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Просмотр"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1406,7 +1463,7 @@ msgstr ""
 "Скопируйте следующий текст и включите его в свое сообщение при отправке "
 "электронного письма в службу поддержки."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

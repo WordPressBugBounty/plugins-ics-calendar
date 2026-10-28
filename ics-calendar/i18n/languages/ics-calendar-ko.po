@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:15-0500\n"
-"PO-Revision-Date: 2026-10-19 14:16-0500\n"
+"POT-Creation-Date: 2026-10-27 14:21-0500\n"
+"PO-Revision-Date: 2026-10-27 14:21-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: ko\n"
@@ -241,7 +241,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "시작하기"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "설정"
@@ -257,7 +257,7 @@ msgid "Utilities"
 msgstr "도구"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "시스템 보고서"
 
@@ -350,7 +350,7 @@ msgstr ""
 "\"legendinline\" 숏코드 속성은 더 이상 사용되지 않습니다. 대신 숏코드에서 "
 "legendstyle=\"inline\"을 사용해 주십시오."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -359,7 +359,7 @@ msgstr ""
 "%1$s이 %2$s프론트엔드 페이지에서 캘린더 제공을 %3$s재개했습니다. 사이트에서 "
 "캐싱 플러그인을 사용하는 경우 캐시를 지워야 할 수 있습니다."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -368,21 +368,21 @@ msgstr ""
 "%1$s에서 프런트엔드 페이지에 캘린더를 표시하는 기능을 %2$s일시 중지%3$s했습니"
 "다. 사이트에서 캐싱 플러그인을 사용하는 경우 캐시를 지워야 할 수도 있습니다."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "%1$s %2$s 개의 일시적 객체를 정리했습니다."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "%1$s개의 과도 현상이 발견되지 않았습니다."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "저장된 모든 ICS 피드 URL이 삭제되었습니다."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -391,7 +391,7 @@ msgstr ""
 "모든 %1$s 설정이 기본값으로 재설정되었으며, 저장된 ICS 피드 URL이 삭제되었습"
 "니다."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -400,11 +400,11 @@ msgstr ""
 "피드 URL에 HTTP 기본 인증 자격 증명이 포함된 것으로 보입니다. 상단의 %2$s 탭 "
 "아래 %1$s 옵션을 해제해 보십시오."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "레거시 피드 요청 방법 사용"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -418,17 +418,17 @@ msgstr ""
 "캘린더의 향후 업데이트를 반영하지 않습니다. 올바른 동적 피드 URL을 얻는 방법"
 "은 %4$s사용자 가이드%5$s를 참조하십시오."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "오류: %1$s의 IP 주소를 확인할 수 없습니다."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "%1$s에 대한 확인된 IP 주소:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -437,7 +437,7 @@ msgstr ""
 "%1$s 외관이 업데이트되었습니다.%2$s 일부 변경 사항을 보려면 페이지를 새로 고"
 "쳐야 할 수 있습니다."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -445,7 +445,7 @@ msgstr ""
 "\"기본 단축 코드\" 필드에 입력된 텍스트는 유효한 단축 코드가 아니며 저장되지 "
 "않았습니다."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -454,11 +454,11 @@ msgstr ""
 "%1$s설정이 업데이트되었습니다.%2$s 일부 변경 사항을 보려면 페이지를 새로 고쳐"
 "야 할 수 있습니다."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "캘린더 이벤트"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "이벤트 다운로드에 실패했습니다."
 
@@ -1347,14 +1347,67 @@ msgid ""
 "An unknown error occurred while attempting to retrieve the requested URL."
 msgstr "요청된 URL을 가져오는 과정에서 알 수 없는 오류가 발생했습니다."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "사용 중인 모든 %1$s 숏코드 나열"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"이 유틸리티는 페이지와 게시물에서 %1$s 숏코드(그리고 %2$s을 사용하는 경우 블"
+"록)가 포함된 모든 부분을 검색합니다. 캘린더에 대한 대규모 변경을 계획 중이거"
+"나 플러그인 사용 현황을 점검하려는 경우 유용합니다. 참고: 이 기능은 콘텐츠 내"
+"의 캘린더만 찾아내며, 테마 파일에 하드코딩된 캘린더는 검색할 수 없습니다."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr "사이트 콘텐츠에서 %1$s 단축 코드(또는 블록)가 발견되지 않았습니다."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "다시 확인"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "제목"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "유형"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "상태"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "편집"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "보기"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "미리보기"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
 msgstr ""
 "다음 텍스트를 복사하여 지원팀에 이메일을 보낼 때 메시지에 포함해 주십시오."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

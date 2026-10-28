@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:16-0500\n"
-"PO-Revision-Date: 2026-10-19 14:16-0500\n"
+"POT-Creation-Date: 2026-10-27 14:22-0500\n"
+"PO-Revision-Date: 2026-10-27 14:22-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: et\n"
@@ -250,7 +250,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Alustamine"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Seaded"
@@ -266,7 +266,7 @@ msgid "Utilities"
 msgstr "Tööriistad"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Süsteemi aruanne"
 
@@ -357,7 +357,7 @@ msgstr ""
 "Lühikoodi atribuut \"legendinline\" on vananenud. Kasutage lühikoodis selle "
 "asemel legendstyle=\"inline\"."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -367,7 +367,7 @@ msgstr ""
 "veebisait kasutab vahemällu salvestavat pistikprogrammi, võib olla vaja "
 "vahemälu tühjendada."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -377,21 +377,21 @@ msgstr ""
 "veebisait kasutab vahemällu salvestamise pistikprogrammi, võib olla vaja "
 "vahemälu tühjendada."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "Kustutatud %1$s %2$s ajutine(d)."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Ühtegi %1$s üleminekut ei leitud."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Kõik salvestatud ICS-voo URL-id on kustutatud."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -400,7 +400,7 @@ msgstr ""
 "Kõik %1$s seaded on taastatud vaikimisi seadetele ja salvestatud ICS-voo URL-"
 "id on kustutatud."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -410,11 +410,11 @@ msgstr ""
 "autentimisandmeid. Proovige lülitada välja %1$s valik eespool oleva %2$s "
 "vahekaardi all."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Kasuta vana feed-päringu meetodit"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -428,17 +428,17 @@ msgstr ""
 "hetkeülevaade kalendrist ega kajasta allika kalendri tulevasi uuendusi. Õige "
 "dünaamilise feed-URL-i saamise juhised leiate meie %4$skasutusjuhendist%5$s."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Viga: IP-aadressi %1$s ei õnnestunud lahendada."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "%1$s jaoks määratud IP-aadress:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -447,7 +447,7 @@ msgstr ""
 "%1$sVälimus uuendatud.%2$s Mõnede muudatuste nägemiseks võib olla vaja lehte "
 "uuendada."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -455,7 +455,7 @@ msgstr ""
 "Väljale „Vaikimisi lühikood” sisestatud tekst ei ole kehtiv lühikood ja seda "
 "ei salvestatud."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -464,11 +464,11 @@ msgstr ""
 "%1$sSeaded on uuendatud.%2$s Mõnede muudatuste nägemiseks võib olla vaja "
 "lehte uuendada."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "kalendrisündmus"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Sündmuse allalaadimine ebaõnnestus."
 
@@ -1376,7 +1376,61 @@ msgid ""
 "An unknown error occurred while attempting to retrieve the requested URL."
 msgstr "Soovitud URL-i kuvamisel tekkis tundmatu viga."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Näita kõiki %1$s kasutusel olevaid lühikoode"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"See utiliit otsib teie lehtedelt ja postitustest kõiki %1$s lühikoodide "
+"esinemisi (ja plokke, kui kasutate %2$s). See on abiks, kui kavandate "
+"kalendrites ulatuslikke muudatusi või kui kontrollite pistikprogrammi "
+"kasutamist. Märkus: see leiab kalendreid ainult sisu seest; see ei suuda "
+"otsida kalendreid, mis on teie teemafailidesse kõvakooditud."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr "Teie veebisaidi sisust ei leitud ühtegi %1$s lühikoodi (või plokki)."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Kontrolli uuesti"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Pealkiri"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Tüüp"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Staatus"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Muuda"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Vaata"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Eelvaade"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1384,7 +1438,7 @@ msgstr ""
 "Kopeerige järgmine tekst ja lisage see oma sõnumisse, kui saadate e-kirja "
 "klienditoele."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

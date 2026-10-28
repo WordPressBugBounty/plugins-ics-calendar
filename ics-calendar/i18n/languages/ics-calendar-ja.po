@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:16-0500\n"
-"PO-Revision-Date: 2026-10-19 14:16-0500\n"
+"POT-Creation-Date: 2026-10-27 14:21-0500\n"
+"PO-Revision-Date: 2026-10-27 14:21-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: ja\n"
@@ -249,7 +249,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "はじめに"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "設定"
@@ -265,7 +265,7 @@ msgid "Utilities"
 msgstr "ユーティリティー"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "システムレポート"
 
@@ -357,7 +357,7 @@ msgstr ""
 "「legendinline」ショートコード属性は非推奨となりました。代わりに、ショート"
 "コード内で legendstyle=\"inline\" を使用してください。"
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -367,7 +367,7 @@ msgstr ""
 "キャッシュプラグインを使用している場合は、キャッシュをクリアする必要があるか"
 "もしれません。"
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -377,21 +377,21 @@ msgstr ""
 "トにキャッシュプラグインを使用している場合は、キャッシュをクリアする必要があ"
 "るかもしれません。"
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "クリア済み %1$s %2$s 一時的データ。"
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "トランジェントは%1$s個見つかりませんでした。"
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "保存されたすべてのICSフィードURLが削除されました。"
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -400,7 +400,7 @@ msgstr ""
 "すべての%1$s設定がデフォルトにリセットされ、保存されたICSフィードURLがクリア"
 "されました。"
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -409,11 +409,11 @@ msgstr ""
 "フィードURLにHTTP基本認証の認証情報が含まれているようです。上記%2$sタブ内"
 "の%1$sオプションをオフにしてみてください。"
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "レガシーフィードリクエストメソッドを使用する"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -428,17 +428,17 @@ msgstr ""
 "しい動的フィードURLの取得方法については、%4$sユーザーガイド%5$sをご参照くださ"
 "い。"
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "エラー: %1$s の IP アドレスを解決できませんでした。"
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "%1$s の解決済み IP アドレス:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -447,7 +447,7 @@ msgstr ""
 "%1$s外観を更新しました。%2$s変更内容を確認するには、ページを更新する必要があ"
 "る場合があります。"
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -455,7 +455,7 @@ msgstr ""
 "「デフォルトのショートコード」フィールドに入力されたテキストは有効なショート"
 "コードではありませんでした。保存されませんでした。"
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -464,11 +464,11 @@ msgstr ""
 "%1$s設定を更新しました。%2$s 一部の変更を確認するには、ページを更新する必要が"
 "ある場合があります。"
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "カレンダーイベント"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "イベントのダウンロードに失敗しました。"
 
@@ -1371,7 +1371,63 @@ msgid ""
 "An unknown error occurred while attempting to retrieve the requested URL."
 msgstr "要求されたURLを取得しようとした際に、不明なエラーが発生しました。"
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "使用中のショートコードをすべて表示 %1$s"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"このユーティリティは、ページや投稿内から %1$s ショートコード（および %2$s を"
+"使用している場合はブロック）が使用されている箇所をすべて検索します。カレン"
+"ダーに大規模な変更を加える予定がある場合や、プラグインの使用状況を監査する場"
+"合に役立ちます。注：この機能はコンテンツ内のカレンダーのみを検索対象としま"
+"す。テーマファイルにハードコードされているカレンダーはスキャンできません。"
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr ""
+"サイトのコンテンツ内に、%1$s のショートコード（またはブロック）は見つかりませ"
+"んでした。"
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "もう一度確認してください"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "タイトル"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "タイプ"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "ステータス"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "編集"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "表示"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "プレビュー"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1379,7 +1435,7 @@ msgstr ""
 "以下のテキストをコピーし、サポート宛てのメールに本文として含めて送信してくだ"
 "さい。"
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

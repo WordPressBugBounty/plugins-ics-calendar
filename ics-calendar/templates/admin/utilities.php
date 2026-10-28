@@ -78,7 +78,7 @@ if (!defined('ABSPATH')) { exit; }
 				
 				<p><?php esc_html_e('This will immediately clear all existing cached calendar data (purge transients), forcing WordPress to reload all calendars the next time they are viewed. Caching will then resume as before.', 'ics-calendar'); ?></p>
 	
-				<p><input type="submit" class="button button-primary" value="<?php esc_attr_e('Clear Cached Calendar Data', 'ics-calendar'); ?>" /></p>
+				<p><input type="submit" class="button" value="<?php esc_attr_e('Clear Cached Calendar Data', 'ics-calendar'); ?>" /></p>
 	
 				<?php
 				if (function_exists('r34ics_admin_full_access') && r34ics_admin_full_access(false)) {
@@ -140,7 +140,7 @@ if (!defined('ABSPATH')) { exit; }
 				<div class="r34ics-input">
 					<label for="r34ics-url-tester-url_to_test" class="screen-reader-text"><?php esc_html_e('Enter feed URL...', 'ics-calendar'); ?></label>
 					<input type="text" name="url_to_test" id="r34ics-url-tester-url_to_test" value="<?php if (!empty($url_tester_result['url'])) { echo esc_url($url_tester_result['url']); } ?>" placeholder="<?php esc_attr_e('Enter feed URL...', 'ics-calendar'); ?>" style="width: 70%;" />
-					<input type="submit" class="button button-primary" value="<?php esc_attr_e('Test URL', 'ics-calendar'); ?>" />
+					<input type="submit" class="button" value="<?php esc_attr_e('Test URL', 'ics-calendar'); ?>" />
 				</div>
 			</form>
 			
@@ -193,7 +193,126 @@ if (!defined('ABSPATH')) { exit; }
 			}
 			?>
 		</div>
+
+		<div id="list-all-calendars-in-use" class="r34ics-inner-box">
+			<?php global $r34ics_list_all_shortcodes; ?>
 		
+			<h3><?php printf(esc_html__('List All %1$s Shortcodes in Use', 'ics-calendar'), 'ICS Calendar'); ?></h3>
+			
+			<?php
+			if (!isset($r34ics_list_all_shortcodes)) {
+				?>
+				<form id="r34ics-list-all-calendars-in-use" method="post" action="#utilities">
+					<?php
+					wp_nonce_field('r34ics', 'r34ics-list-all-calendars-in-use-nonce');
+					?>
+					<p>
+						<?php
+						printf(esc_html__('This utility searches your pages and posts for all instances of %1$s shortcodes (and blocks, if you are using %2$s). It is helpful if you are planning any large-scale changes to your calendars or if you are auditing your use of the plugin. Note: This locates calendars within content only; it cannot scan for calendars that are hardcoded into your theme files.', 'ics-calendar'), 'ICS Calendar', 'ICS Calendar Pro');
+						?>
+					</p>
+					<p><input type="submit" class="button" value="<?php
+					echo esc_attr(sprintf(esc_html__('List All %1$s Shortcodes in Use', 'ics-calendar'), 'ICS Calendar'));
+					?>" /></p>	
+				</form>
+				<?php
+			}
+			elseif (empty($r34ics_list_all_shortcodes)) {
+				?>
+				<form id="r34ics-list-all-calendars-in-use" method="post" action="#utilities">
+					<?php
+					wp_nonce_field('r34ics', 'r34ics-list-all-calendars-in-use-nonce');
+					?>
+					<p><em>
+						<?php
+						printf(esc_html__('No instances of %1$s shortcodes (or blocks) were found in your site content.', 'ics-calendar'), 'ICS Calendar');
+						?>
+					</em></p>
+					<p><input type="submit" class="button" value="<?php echo esc_attr(esc_html__('Check Again', 'ics-calendar')); ?>" /></p>
+				</form>
+				<?php
+			}
+			else {
+				// Get the list of post types
+				$post_types = get_post_types([], 'objects', 'or');
+				?>
+				<table class="wp-list-table widefat striped table-view-list posts">
+					<thead>
+						<tr>
+							<?php
+							foreach (array_keys($r34ics_list_all_shortcodes[key($r34ics_list_all_shortcodes)]) as $field) {
+								$field_label = '';
+								switch ($field) {
+									case 'ID':
+										$field_label = 'ID';
+										break;
+									case 'post_title':
+										$field_label = esc_html__('Title', 'ics-calendar');
+										break;
+									case 'post_type':
+										$field_label = esc_html__('Type', 'ics-calendar');
+										break;
+									case 'post_status':
+										$field_label = esc_html__('Status', 'ics-calendar');
+										break;
+									default:
+										$field_label = ucwords(str_replace('_', ' ', $field));
+										break;
+								}
+								?>
+								<th><?php echo wp_kses_post($field_label); ?></th>
+								<?php
+							}
+							?>
+						</tr>
+					</thead>
+					<tbody>
+						<?php
+						foreach ((array)$r34ics_list_all_shortcodes as $row) {
+							?>
+							<tr>
+								<?php
+								foreach ((array)$row as $field => $value) {
+									?>
+									<td data-field="<?php echo esc_attr($field); ?>">
+										<?php echo wp_kses_post($value); ?>
+										<?php
+										if ($field == 'post_title') {
+											?>
+											<div><small>
+												<?php
+												if (current_user_can('edit_others_posts')) {
+													?>
+													<a href="<?php echo admin_url('post.php?post=' . intval($row['ID']) . '&action=edit'); ?>" target="_blank"><?php esc_html_e('Edit', 'ics-calendar'); ?></a>
+													<?php
+												}
+												if (!empty($post_types[$row['post_type']]->public)) {
+													if (current_user_can('edit_others_posts')) { echo ' | '; }
+													?>
+													<a href="<?php echo home_url('?p=' . intval($row['ID']) . '&preview=true'); ?>" target="_blank"><?php echo ($row['post_status'] == 'publish' ? esc_html__('View', 'ics-calendar') : esc_html__('Preview', 'ics-calendar')); ?></a>
+													<?php
+												}
+												?>
+											</small></div>
+											<?php
+										}
+										?>
+									</td>
+									<?php
+								}
+								?>
+							</tr>
+							<?php
+						}
+						?>
+					</tbody>
+				</table>
+				<?php
+			}
+			?>
+
+		</div>	
+			
 		<?php do_action('r34ics_admin_utilities_more'); ?>
 	
 	</div>

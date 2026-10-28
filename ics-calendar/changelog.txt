@@ -1,5 +1,17 @@
 === ICS Calendar Changelog ===
 
+= 12.3.0 - 2026.10.28 =
+
+* Admin:
+  * Added **List All ICS Calendar Shortcodes in Use** utility, providing a way to quickly locate all instances of ICS Calendar throughout your site content.
+  * Minor interface tweaks.
+* Miscellaneous:
+  * Fixed logic that would cause the `r34ics_enqueue_conditional_scripts` action to run when calendars are paused.
+  * *Bumped minimum PHP requirement to 8.1.* While this version of ICS Calendar has not specifically implemented code changes that require PHP 8.x, this change was made due to the security vulnerabilities identified in earlier PHP versions in October 2026. If your server is running an earlier version of PHP, please update immediately!
+  * Removed older changelog entries from `readme.txt`. Full changelog is available in `changelog.txt`.
+* i18n:
+  * Updated translation strings.
+
 = 12.2.1 - 2026.10.23 =
 
 * Miscellaneous:

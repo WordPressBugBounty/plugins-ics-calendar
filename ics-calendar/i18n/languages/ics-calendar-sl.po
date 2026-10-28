@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:14-0500\n"
-"PO-Revision-Date: 2026-10-19 14:14-0500\n"
+"POT-Creation-Date: 2026-10-27 14:20-0500\n"
+"PO-Revision-Date: 2026-10-27 14:20-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: sl\n"
@@ -252,7 +252,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Začetek"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Nastavitve"
@@ -268,7 +268,7 @@ msgid "Utilities"
 msgstr "Pripomočki"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Sistemsko poročilo"
 
@@ -361,7 +361,7 @@ msgstr ""
 "Atribut kratkega kodeksa „legendinline“ je zastarel. Namesto tega v kratkem "
 "kodeksu uporabite legendstyle=\"inline\"."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -371,7 +371,7 @@ msgstr ""
 "vaša spletna stran uporablja vtičnik za shranjevanje v predpomnilniku, boste "
 "morda morali izbrisati predpomnilnik."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -381,21 +381,21 @@ msgstr ""
 "Če vaša spletna stran uporablja vtičnik za shranjevanje v predpomnilniku, "
 "boste morda morali izbrisati predpomnilnik."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "Izbrisano %1$s %2$s prehodno stanje."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Ni bilo najdenih %1$s prehodnih pojavov."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Vsi shranjeni URL-ji ICS-viri so bili izbrisani."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -404,7 +404,7 @@ msgstr ""
 "Vse %1$s nastavitve so bile ponastavljene na privzete vrednosti, shranjeni "
 "URL-ji ICS-viri pa so bili izbrisani."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -413,11 +413,11 @@ msgstr ""
 "Vaš URL vir vsebuje podatke za osnovno HTTP-avtentifikacijo. Poskusite "
 "izklopiti možnost %1$s v zavihku %2$s zgoraj."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Uporabi metodo zahtevka za starejše vire"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -433,17 +433,17 @@ msgstr ""
 "pridobivanju pravilnega dinamičnega URL-ja si oglejte naš %4$suporabniški "
 "priročnik%5$s."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Napaka: IP naslova za %1$s ni bilo mogoče razrešiti."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "Določena IP-naslov za %1$s:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -452,7 +452,7 @@ msgstr ""
 "%1$sVidez je bil posodobljen.%2$s Morda boste morali osvežiti stran, da "
 "boste videli nekatere spremembe."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -460,7 +460,7 @@ msgstr ""
 "Besedilo, vneseno v polje »Privzeti kratki kod«, ni veljaven kratki kod in "
 "ni bilo shranjeno."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -469,11 +469,11 @@ msgstr ""
 "%1$sNastavitve so posodobljene.%2$s Morda boste morali osvežiti stran, da "
 "boste videli nekatere spremembe."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "koledarski dogodek"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Prenos dogodka ni uspel."
 
@@ -1388,7 +1388,63 @@ msgid ""
 msgstr ""
 "Pri poskusu pridobivanja zahtevanega URL-ja je prišlo do neznane napake."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Prikaži vse %1$s kratke kode, ki so v uporabi"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"Ta pripomoček v vaših straneh in objavah poišče vse pojavitve kratkih kod "
+"%1$s (in blokov, če uporabljate %2$s). To je koristno, če načrtujete obsežne "
+"spremembe v koledarjih ali če preverjate uporabo vtičnika. Opomba: Ta "
+"pripomoček poišče le koledarje znotraj vsebine; ne more pa iskati "
+"koledarjev, ki so trdno vgrajeni v datoteke vaše teme."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr ""
+"V vsebini vaše spletne strani ni bilo najdenih nobenih primerov kratkih kod "
+"(ali blokov) %1$s."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Ponovno preveri"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Naslov"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Vrsta"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Stanje"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Uredi"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Pogled"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Predogled"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1396,7 +1452,7 @@ msgstr ""
 "Prosimo, kopirajte naslednji tekst in ga vključite v svoje sporočilo, ko "
 "pošiljate e-pošto podpori."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

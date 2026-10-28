@@ -1231,15 +1231,15 @@ if (!class_exists('R34ICS')) {
 	
 	
 		public function enqueue_scripts() {
-			// Add conditional scripts (needs to happen before we bail out)
+			// Bail out here if ICS Calendar is paused and we're on the front end
+			if (!is_admin() && get_option('r34ics_paused')) { return; }
+					
+			// Add conditional scripts (needs to happen before the second bail out)
 			do_action('r34ics_enqueue_conditional_scripts');
 	
 			// Bail out now if we've already done this
 			if ($this->scripts_enqueued || empty($this->scripts_registered)) { return; }
 			
-			// Bail out here if ICS Calendar is paused and we're on the front end
-			if (!is_admin() && get_option('r34ics_paused')) { return; }
-					
 			// ICS Calendar JS
 			wp_enqueue_script('ics-calendar');
 			
@@ -2333,11 +2333,12 @@ if (!class_exists('R34ICS')) {
 		
 		protected function _admin_page_callback_utilities() {
 			// Prepare deferred admin notices
-			global $r34ics_deferred_admin_notices;
+			global $r34ics_deferred_admin_notices, $r34ics_list_all_shortcodes;
 			if (empty($r34ics_deferred_admin_notices)) {
 				$r34ics_deferred_admin_notices = get_option('r34ics_deferred_admin_notices', array());
 			}
 
+			// PAUSE CALENDARS
 			if (isset($_POST['r34ics-paused-nonce']) && wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['r34ics-paused-nonce'])), 'r34ics')) {
 				if (intval($_POST['r34ics_paused'] ?? 0) == 0) {
 					update_option('r34ics_paused', false, true);
@@ -2357,6 +2358,7 @@ if (!class_exists('R34ICS')) {
 				}
 			}
 
+			// CLEAR CACHED CALENDAR DATA
 			if (isset($_POST['r34ics-purge-calendar-transients-nonce']) && wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['r34ics-purge-calendar-transients-nonce'])), 'r34ics')) {
 				$reset_options = sanitize_text_field(wp_unslash($_POST['reset_options'] ?? ''));
 				$cleared = r34ics_purge_calendar_transients($reset_options);
@@ -2393,6 +2395,47 @@ if (!class_exists('R34ICS')) {
 						default: break;
 					}
 				}
+			}
+			
+			// LIST ALL SHORTCODES
+			if (isset($_POST['r34ics-list-all-calendars-in-use-nonce']) && wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['r34ics-list-all-calendars-in-use-nonce'])), 'r34ics')) {
+				global $wpdb;
+				/**
+				 * Search content for instances of ICS Calendar shortcodes and blocks
+				 * 
+				 * NOTE! We are using direct SQL here because get_posts() cannot retrieve the
+				 * precise set of data needed. The SQL statement does not accept ANY user input,
+				 * does not use any functions that can be modified by filters or actions, and
+				 * properly uses WordPress SQL escaping functions. We're suppressing these checks
+				 * because they return false positives.
+				 */
+				// phpcs:disable PluginCheck.Security.DirectDB.UnescapedDBParameter
+				// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery
+				// phpcs:disable WordPress.DB.DirectDatabaseQuery.NoCaching
+				// phpcs:disable WordPress.DB.PreparedSQL.NotPrepared
+				$matches = ['[ics_calendar', '<!-- wp:ics-calendar'];
+				$condition = '(p.post_title LIKE %s OR p.post_content LIKE %s OR m.meta_value LIKE %s)';
+				$where = implode(' OR ', array_fill(0, count($matches), $condition));
+				$like_values = [];
+				foreach ($matches as $match) {
+					$pattern = '%' . $wpdb->esc_like($match) . '%';
+					array_push($like_values, $pattern, $pattern, $pattern);
+				}
+				$sql = "
+					SELECT DISTINCT p.ID, p.post_title, p.post_type, p.post_status
+					FROM {$wpdb->posts} AS p
+					LEFT JOIN {$wpdb->postmeta} AS m ON p.ID = m.post_id
+					WHERE p.post_status != 'inherit'
+						AND ({$where})
+						AND p.post_type != 'r34icspro_calendar'
+					ORDER BY p.post_type ASC, p.post_title ASC
+					LIMIT 1000
+				";
+				$r34ics_list_all_shortcodes = $wpdb->get_results($wpdb->prepare($sql, $like_values), ARRAY_A);
+				// phpcs:enable PluginCheck.Security.DirectDB.UnescapedDBParameter
+				// phpcs:enable WordPress.DB.DirectDatabaseQuery.DirectQuery
+				// phpcs:enable WordPress.DB.DirectDatabaseQuery.NoCaching
+				// phpcs:enable WordPress.DB.PreparedSQL.NotPrepared
 			}
 
 			// Save deferred admin notices

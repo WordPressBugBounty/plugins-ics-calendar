@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:16-0500\n"
-"PO-Revision-Date: 2026-10-19 14:16-0500\n"
+"POT-Creation-Date: 2026-10-27 14:21-0500\n"
+"PO-Revision-Date: 2026-10-27 14:21-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: hu\n"
@@ -252,7 +252,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Kezdjük el"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Beállítások"
@@ -268,7 +268,7 @@ msgid "Utilities"
 msgstr "Segédprogramok"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Rendszerjelentés"
 
@@ -361,7 +361,7 @@ msgstr ""
 "A „legendinline” rövidkód attribútum elavult. Kérjük, helyette a "
 "legendstyle=\"inline\" attribútumot használja a rövidkódjában."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -371,7 +371,7 @@ msgstr ""
 "Ha webhelyed cache-plugint használ, akkor lehet, hogy törölnöd kell a cache-"
 "t."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -380,21 +380,21 @@ msgstr ""
 "%1$s %2$sfelfüggesztette%3$s a naptárak megjelenítését a frontend oldalakon. "
 "Ha webhelye cache-plugint használ, akkor lehet, hogy törölnie kell a cache-t."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "%1$s %2$s átmeneti állapot törölve."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Nem találtunk %1$s átmeneti állapotot."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Az összes mentett ICS-feed URL-cím törölve lett."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -403,7 +403,7 @@ msgstr ""
 "Az összes %1$s beállítás alapértelmezett értékre lett visszaállítva, és a "
 "mentett ICS-feed URL-ek törölve lettek."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -412,11 +412,11 @@ msgstr ""
 "Úgy tűnik, hogy a feed URL-je HTTP alapvető hitelesítési adatokat tartalmaz. "
 "Próbálja meg kikapcsolni a fenti %2$s fül alatt található %1$s opciót."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Használja a régi feed-lekérés módszert"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -432,17 +432,17 @@ msgstr ""
 "megszerzésével kapcsolatos utasításokat a %4$sFelhasználói útmutatóban%5$s "
 "találja."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Hiba: Nem sikerült feloldani a %1$s IP-címet."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "Megoldott IP-cím %1$s:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -451,7 +451,7 @@ msgstr ""
 "%1$sMegjelenés frissítve.%2$s Lehet, hogy frissítenie kell az oldalt, hogy "
 "lássa a változásokat."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -459,7 +459,7 @@ msgstr ""
 "Az „Alapértelmezett rövidkód” mezőbe beírt szöveg nem érvényes rövidkód, "
 "ezért nem lett elmentve."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -468,11 +468,11 @@ msgstr ""
 "%1$sBeállítások frissítve.%2$s Lehet, hogy frissítenie kell az oldalt, hogy "
 "lássa a változásokat."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "naptári esemény"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Az esemény letöltése sikertelen."
 
@@ -1396,7 +1396,62 @@ msgid ""
 "An unknown error occurred while attempting to retrieve the requested URL."
 msgstr "Ismeretlen hiba történt a kért URL lekérésének kísérlete közben."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Az összes használatban lévő %1$s rövidkód felsorolása"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"Ez a segédprogram átkutatja az oldalait és bejegyzéseit, és megkeresi az "
+"összes %1$s rövidkódot (valamint a blokkokat, ha %2$s-et használ). Hasznos "
+"lehet, ha nagyszabású változtatásokat tervez a naptáraiban, vagy ha "
+"ellenőrzi a bővítmény használatát. Megjegyzés: Ez a segédprogram kizárólag a "
+"tartalomban található naptárakat keresi meg; nem képes felkutatni azokat a "
+"naptárakat, amelyek közvetlenül a témafájlokba vannak beágyazva."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr "A webhely tartalmában nem találtunk %1$s rövidkódot (vagy blokkot)."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Ellenőrizze újra"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Cím"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Típus"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Állapot"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Megtekintés"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Előnézet"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1404,7 +1459,7 @@ msgstr ""
 "Kérjük, másolja ki az alábbi szöveget, és illessze be az üzenetébe, amikor e-"
 "mailt küld a támogatásnak."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

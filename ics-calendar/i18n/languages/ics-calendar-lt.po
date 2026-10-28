@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:15-0500\n"
-"PO-Revision-Date: 2026-10-19 14:15-0500\n"
+"POT-Creation-Date: 2026-10-27 14:21-0500\n"
+"PO-Revision-Date: 2026-10-27 14:21-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: lt\n"
@@ -252,7 +252,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Pradėkime"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Nustatymai"
@@ -268,7 +268,7 @@ msgid "Utilities"
 msgstr "Įrankiai"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Sistemos ataskaita"
 
@@ -362,7 +362,7 @@ msgstr ""
 "Trumpasis kodas „legendinline“ yra pasenęs. Vietoj jo trumpajame kode "
 "naudokite legendstyle=\"inline\"."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -371,7 +371,7 @@ msgstr ""
 "%1$s atnaujino %2$s%3$s kalendorių teikimą priekiniuose puslapiuose. Jei "
 "jūsų svetainė naudoja talpyklos papildinį, gali tekti išvalyti talpyklą."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -380,21 +380,21 @@ msgstr ""
 "%1$s pagrindiniuose puslapiuose pateikia %2$spaused%3$s kalendorius. Jei "
 "jūsų svetainė naudoja talpyklos papildinį, gali tekti išvalyti talpyklą."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "Išvalyta %1$s %2$s laikina (-os) informacija (-os)."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Nerasta %1$s pereinamųjų reiškinių."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Visi išsaugoti ICS srauto URL adresai buvo ištrinti."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -403,7 +403,7 @@ msgstr ""
 "Visi %1$s nustatymai buvo atkurti į numatytuosius, o išsaugoti ICS srauto "
 "URL adresai buvo ištrinti."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -413,11 +413,11 @@ msgstr ""
 "autentifikavimo kredencialai. Pabandykite išjungti %1$s parinktį "
 "viršutiniame %2$s skirtuke."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Naudokite senąjį tiekimo užklausos metodą"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -432,17 +432,17 @@ msgstr ""
 "būsimų šaltinio kalendoriaus atnaujinimų. Teisingo dinaminio srauto URL "
 "gavimo instrukcijas rasite mūsų %4$svartotojo vadove%5$s."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Klaida: Nepavyko nustatyti IP adreso %1$s."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "Nustatytas IP adresas %1$s:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -451,7 +451,7 @@ msgstr ""
 "%1$sAtnaujintas išvaizda.%2$s Kad pamatytumėte kai kuriuos pakeitimus, gali "
 "tekti atnaujinti puslapį."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -459,7 +459,7 @@ msgstr ""
 "Į lauką „Numatytasis trumpasis kodas“ įvestas tekstas nėra galiojantis "
 "trumpasis kodas ir nebuvo išsaugotas."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -468,11 +468,11 @@ msgstr ""
 "%1$sNustatymai atnaujinti.%2$s Kad pamatytumėte kai kuriuos pakeitimus, gali "
 "tekti atnaujinti puslapį."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "kalendoriaus įvykis"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Renginio atsisiuntimas nepavyko."
 
@@ -1394,7 +1394,61 @@ msgid ""
 "An unknown error occurred while attempting to retrieve the requested URL."
 msgstr "Bandant gauti prašomą URL adresą įvyko nežinoma klaida."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Rodyti visus %1$s naudojamus trumpuosius kodus"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"Ši programa ieško jūsų puslapiuose ir įrašuose visų %1$s trumposios kodų "
+"pavyzdžių (ir blokų, jei naudojate %2$s). Tai pravers, jei planuojate "
+"didelio masto kalendorių pakeitimus arba tikrinate, kaip naudojate šį "
+"įskiepį. Pastaba: ši programa kalendorius randa tik turinyje; ji negali "
+"aptikti kalendorių, kurie yra įrašyti tiesiogiai į jūsų temos failus."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr "Jūsų svetainės turinyje nerasta jokių %1$s trumpųjų kodų (arba blokų)."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Patikrinkite dar kartą"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Pavadinimas"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Tipas"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Būsena"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Redaguoti"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Peržiūrėti"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Peržiūra"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1402,7 +1456,7 @@ msgstr ""
 "Prašome nukopijuoti šį tekstą ir įtraukti jį į savo žinutę, kai rašote "
 "laišką pagalbos tarnybai."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

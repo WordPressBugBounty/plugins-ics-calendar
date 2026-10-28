@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:16-0500\n"
-"PO-Revision-Date: 2026-10-19 14:17-0500\n"
+"POT-Creation-Date: 2026-10-27 14:22-0500\n"
+"PO-Revision-Date: 2026-10-27 14:22-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: el\n"
@@ -256,7 +256,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Ξεκινώντας"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Ρυθμίσεις"
@@ -272,7 +272,7 @@ msgid "Utilities"
 msgstr "Παροχές"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Αναφορά Συστήματος"
 
@@ -367,7 +367,7 @@ msgstr ""
 "Το χαρακτηριστικό \"legendinline\" του shortcode έχει καταργηθεί. "
 "Χρησιμοποιήστε αντ' αυτού το legendstyle=\"inline\" στο shortcode σας."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -377,7 +377,7 @@ msgstr ""
 "σελίδες. Εάν ο ιστότοπός σας χρησιμοποιεί plugin προσωρινής αποθήκευσης, "
 "ίσως χρειαστεί να καθαρίσετε την προσωρινή μνήμη."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -387,21 +387,21 @@ msgstr ""
 "Εάν ο ιστότοπός σας χρησιμοποιεί ένα πρόσθετο προσωρινής αποθήκευσης, ίσως "
 "χρειαστεί να καθαρίσετε την προσωρινή μνήμη."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "Εκκαθάριση %1$s %2$s παροδικών στοιχείων."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Δεν βρέθηκαν %1$s μεταβατικά φαινόμενα."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Όλες οι αποθηκευμένες διευθύνσεις URL τροφοδοσίας ICS έχουν διαγραφεί."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -410,7 +410,7 @@ msgstr ""
 "Όλες οι %1$s ρυθμίσεις έχουν επαναφερθεί στις προεπιλεγμένες τιμές και οι "
 "αποθηκευμένες διευθύνσεις URL τροφοδοσίας ICS έχουν διαγραφεί."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -420,11 +420,11 @@ msgstr ""
 "πιστοποίησης HTTP. Δοκιμάστε να απενεργοποιήσετε την επιλογή %1$s στην "
 "καρτέλα %2$s παραπάνω."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Χρησιμοποιήστε την παλιά μέθοδο αιτήματος τροφοδοσίας"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -441,17 +441,17 @@ msgstr ""
 "%4$sΟδηγό χρήστη%5$s για οδηγίες σχετικά με την απόκτηση της σωστής "
 "δυναμικής διεύθυνσης URL τροφοδοσίας."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Σφάλμα: Δεν ήταν δυνατή η ανάλυση της διεύθυνσης IP για το %1$s."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "Επίλυση διεύθυνσης IP για %1$s:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -460,7 +460,7 @@ msgstr ""
 "%1$sΕμφάνιση ενημερωμένη.%2$s Ίσως χρειαστεί να ανανεώσετε τη σελίδα για να "
 "δείτε ορισμένες αλλαγές."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -468,7 +468,7 @@ msgstr ""
 "Το κείμενο που εισήχθη στο πεδίο \"Προεπιλεγμένος σύντομος κωδικός\" δεν "
 "είναι έγκυρος σύντομος κωδικός και δεν αποθηκεύτηκε."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -477,11 +477,11 @@ msgstr ""
 "%1$sΟι ρυθμίσεις ενημερώθηκαν.%2$s Ίσως χρειαστεί να ανανεώσετε τη σελίδα "
 "για να δείτε ορισμένες αλλαγές."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "γεγονός ημερολογίου"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Η λήψη του συμβάντος απέτυχε."
 
@@ -1426,7 +1426,64 @@ msgstr ""
 "Παρουσιάστηκε ένα άγνωστο σφάλμα κατά την προσπάθεια ανάκτησης της "
 "ζητούμενης διεύθυνσης URL."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Λίστα όλων των %1$s shortcodes που χρησιμοποιούνται"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"Αυτό το βοηθητικό πρόγραμμα αναζητά στις σελίδες και τις αναρτήσεις σας όλες "
+"τις εμφανίσεις των shortcodes %1$s (καθώς και των μπλοκ, αν χρησιμοποιείτε "
+"το %2$s). Είναι χρήσιμο αν σχεδιάζετε αλλαγές μεγάλης κλίμακας στα "
+"ημερολόγιά σας ή αν ελέγχετε τη χρήση του πρόσθετου. Σημείωση: Το πρόγραμμα "
+"εντοπίζει ημερολόγια μόνο μέσα στο περιεχόμενο· δεν μπορεί να ανιχνεύσει "
+"ημερολόγια που είναι ενσωματωμένα στα αρχεία του θέματος σας."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr ""
+"Δεν εντοπίστηκαν περιπτώσεις %1$s σύντομων κωδικών (ή μπλοκ) στο περιεχόμενο "
+"του ιστότοπού σας."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Ελέγξτε ξανά"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Τίτλος"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Τύπος"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Κατάσταση"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Προβολή"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Προεπισκόπηση"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1434,7 +1491,7 @@ msgstr ""
 "Αντιγράψτε το παρακάτω κείμενο και συμπεριλάβετέ το στο μήνυμά σας όταν "
 "στέλνετε email στην υποστήριξη."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "

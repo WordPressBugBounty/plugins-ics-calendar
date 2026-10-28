@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICS Calendar\n"
-"POT-Creation-Date: 2026-10-19 14:15-0500\n"
-"PO-Revision-Date: 2026-10-19 14:15-0500\n"
+"POT-Creation-Date: 2026-10-27 14:20-0500\n"
+"PO-Revision-Date: 2026-10-27 14:20-0500\n"
 "Last-Translator: Scott Anderson <scott@room34.com>\n"
 "Language-Team: \n"
 "Language: ro\n"
@@ -255,7 +255,7 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Primii pași"
 
-#: class-r34ics.php:471 class-r34ics.php:2471 templates/admin/admin.php:28
+#: class-r34ics.php:471 class-r34ics.php:2501 templates/admin/admin.php:28
 #: templates/admin/settings.php:11
 msgid "Settings"
 msgstr "Setări"
@@ -271,7 +271,7 @@ msgid "Utilities"
 msgstr "Utilităţi"
 
 #: class-r34ics.php:474 templates/admin/admin.php:37
-#: templates/admin/utilities.php:209 templates/admin/utilities.php:218
+#: templates/admin/utilities.php:328 templates/admin/utilities.php:337
 msgid "System Report"
 msgstr "Report sistem"
 
@@ -365,7 +365,7 @@ msgstr ""
 "Atributul „legendinline” al codului scurt este învechit. Vă rugăm să "
 "utilizați în schimb legendstyle=\"inline\" în codul scurt."
 
-#: class-r34ics.php:2345
+#: class-r34ics.php:2346
 #, php-format
 msgid ""
 "%1$s has %2$sresumed%3$s serving calendars on front end pages. If your site "
@@ -375,7 +375,7 @@ msgstr ""
 "ul dvs. utilizează un plugin de cache, poate fi necesar să goliți memoria "
 "cache."
 
-#: class-r34ics.php:2353
+#: class-r34ics.php:2354
 #, php-format
 msgid ""
 "%1$s has %2$spaused%3$s serving calendars on front end pages. If your site "
@@ -385,21 +385,21 @@ msgstr ""
 "site-ul dvs. utilizează un plugin de cache, poate fi necesar să goliți "
 "memoria cache."
 
-#: class-r34ics.php:2365
+#: class-r34ics.php:2367
 #, php-format
 msgid "Cleared %1$s %2$s transient(s)."
 msgstr "Șterse %1$s %2$s tranzitorii."
 
-#: class-r34ics.php:2372
+#: class-r34ics.php:2374
 #, php-format
 msgid "No %1$s transients were found."
 msgstr "Nu s-au găsit %1$s tranzitorii."
 
-#: class-r34ics.php:2381
+#: class-r34ics.php:2383
 msgid "All saved ICS feed URLs have been cleared."
 msgstr "Toate adresele URL ale fluxurilor ICS salvate au fost șterse."
 
-#: class-r34ics.php:2388
+#: class-r34ics.php:2390
 #, php-format
 msgid ""
 "All %1$s settings have been reset to defaults, and saved ICS feed URLs have "
@@ -408,7 +408,7 @@ msgstr ""
 "Toate setările %1$s au fost resetate la valorile implicite, iar adresele URL "
 "ale fluxurilor ICS salvate au fost șterse."
 
-#: class-r34ics.php:2471
+#: class-r34ics.php:2501
 #, php-format
 msgid ""
 "Your feed URL appears to contain HTTP Basic Authentication credentials. Try "
@@ -418,11 +418,11 @@ msgstr ""
 "Authentication. Încercați să dezactivați opțiunea %1$s din fila %2$s de mai "
 "sus."
 
-#: class-r34ics.php:2471 templates/admin/settings.php:85
+#: class-r34ics.php:2501 templates/admin/settings.php:85
 msgid "Use legacy feed request method"
 msgstr "Utilizați metoda de solicitare a fluxului vechi"
 
-#: class-r34ics.php:2477
+#: class-r34ics.php:2507
 #, php-format
 msgid ""
 "%1$sThis URL points to a file in your Media Library.%2$s While you should be "
@@ -438,17 +438,17 @@ msgstr ""
 "%4$sGhidul utilizatorului%5$s pentru instrucțiuni privind obținerea adresei "
 "URL corecte a fluxului dinamic."
 
-#: class-r34ics.php:2483
+#: class-r34ics.php:2513
 #, php-format
 msgid "Error: Could not resolve IP address for %1$s."
 msgstr "Eroare: Nu s-a putut rezolva adresa IP pentru %1$s."
 
-#: class-r34ics.php:2486
+#: class-r34ics.php:2516
 #, php-format
 msgid "Resolved IP address for %1$s:"
 msgstr "Adresă IP rezolvată pentru %1$s:"
 
-#: class-r34ics.php:2514
+#: class-r34ics.php:2544
 #, php-format
 msgid ""
 "%1$sAppearance updated.%2$s You may need to refresh the page to see some "
@@ -457,7 +457,7 @@ msgstr ""
 "%1$sAspect actualizat.%2$s Este posibil să fie necesar să reîmprospătați "
 "pagina pentru a vedea unele modificări."
 
-#: class-r34ics.php:2574
+#: class-r34ics.php:2604
 msgid ""
 "The text entered in the \"Default shortcode\" field is not a valid "
 "shortcode, and was not saved."
@@ -465,7 +465,7 @@ msgstr ""
 "Textul introdus în câmpul „Cod scurt implicit” nu este un cod scurt valid și "
 "nu a fost salvat."
 
-#: class-r34ics.php:2631
+#: class-r34ics.php:2661
 #, php-format
 msgid ""
 "%1$sSettings updated.%2$s You may need to refresh the page to see some "
@@ -474,11 +474,11 @@ msgstr ""
 "%1$sSetările au fost actualizate.%2$s Este posibil să fie necesar să "
 "reîmprospătați pagina pentru a vedea unele modificări."
 
-#: class-r34ics.php:2953
+#: class-r34ics.php:2983
 msgid "calendar event"
 msgstr "eveniment calendaristic"
 
-#: class-r34ics.php:2959
+#: class-r34ics.php:2989
 msgid "Event download failed."
 msgstr "Descărcarea evenimentului a eșuat."
 
@@ -1412,7 +1412,64 @@ msgstr ""
 "A apărut o eroare necunoscută în timpul încercării de recuperare a adresei "
 "URL solicitate."
 
+#: templates/admin/utilities.php:200 templates/admin/utilities.php:215
+#, php-format
+msgid "List All %1$s Shortcodes in Use"
+msgstr "Afișează toate %1$s codurile scurte utilizate"
+
 #: templates/admin/utilities.php:211
+#, php-format
+msgid ""
+"This utility searches your pages and posts for all instances of %1$s "
+"shortcodes (and blocks, if you are using %2$s). It is helpful if you are "
+"planning any large-scale changes to your calendars or if you are auditing "
+"your use of the plugin. Note: This locates calendars within content only; it "
+"cannot scan for calendars that are hardcoded into your theme files."
+msgstr ""
+"Acest utilitar caută în paginile și postările tale toate aparițiile "
+"codurilor scurte %1$s (și ale blocurilor, dacă folosești %2$s). Este util "
+"dacă ai în plan modificări de amploare la calendarele tale sau dacă verifici "
+"modul în care utilizezi pluginul. Notă: Acest utilitar localizează "
+"calendarele doar în cadrul conținutului; nu poate căuta calendarele care "
+"sunt codificate direct în fișierele temei tale."
+
+#: templates/admin/utilities.php:228
+#, php-format
+msgid ""
+"No instances of %1$s shortcodes (or blocks) were found in your site content."
+msgstr ""
+"Nu s-au găsit instanțe ale codurilor scurte (sau blocurilor) %1$s în "
+"conținutul site-ului dumneavoastră."
+
+#: templates/admin/utilities.php:231
+msgid "Check Again"
+msgstr "Verificați din nou"
+
+#: templates/admin/utilities.php:250
+msgid "Title"
+msgstr "Titlu"
+
+#: templates/admin/utilities.php:253
+msgid "Type"
+msgstr "Tip"
+
+#: templates/admin/utilities.php:256
+msgid "Status"
+msgstr "Stare"
+
+#: templates/admin/utilities.php:286
+msgid "Edit"
+msgstr "Editeaza"
+
+#: templates/admin/utilities.php:292
+msgid "View"
+msgstr "Vezi"
+
+#: templates/admin/utilities.php:292
+msgid "Preview"
+msgstr "Previzualizare"
+
+#: templates/admin/utilities.php:330
 msgid ""
 "Please copy the following text and include it in your message when emailing "
 "support."
@@ -1420,7 +1477,7 @@ msgstr ""
 "Vă rugăm să copiați textul următor și să îl includeți în mesajul dvs. atunci "
 "când trimiteți un e-mail către serviciul de asistență."
 
-#: templates/admin/utilities.php:214
+#: templates/admin/utilities.php:333
 #, php-format
 msgid ""
 "Also please include the %1$s shortcode exactly as you have it entered on the "
