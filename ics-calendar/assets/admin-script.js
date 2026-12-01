@@ -1,11 +1,11 @@
 /*! ICS Calendar admin scripts https://icscalendar.com */
 
-
 jQuery(function() {
 
 	// Admin page tabbed navigation
 	jQuery('.r34ics-menu a, .wrap.r34ics a[href^="#"]').on('click', function() {
-		var href = jQuery(this).attr('href');
+		const href = jQuery(this).attr('href');
+		if (href.indexOf('#') != 0) { return true; }
 		jQuery(href).attr('data-current', 'current').siblings().removeAttr('data-current');
 		jQuery('.r34ics-menu a[href*="' + href + '"], nav a[href*="' + href + '"]').attr('data-current', 'current').parent().siblings().find('a').removeAttr('data-current');
 		if (history.pushState) {
@@ -35,7 +35,7 @@ jQuery(function() {
 		}
 		
 		// Concatenate shortcode
-		var r34ics_shortcode = '[ics_calendar url="' + jQuery('#insert_r34ics_url').val().replace('"','') + '"';
+		let r34ics_shortcode = '[ics_calendar url="' + jQuery('#insert_r34ics_url').val().replace('"','') + '"';
 		if (jQuery('#insert_r34ics_title').val() != '') {
 			r34ics_shortcode += ' title="' + jQuery('#insert_r34ics_title').val().replace('"','') + '"';
 		}
@@ -70,18 +70,21 @@ jQuery(function() {
 		jQuery('#insert_r34ics').removeClass('open');
 		return false;
 	});
-
+	
 });
 
-document.addEventListener("DOMContentLoaded", function() {
+jQuery(document).ready(function() {
 
 	// Load page with correct tab selected
-	if (jQuery('.r34ics').length > 0) {
-		setTimeout(function() {
-			var initial_tab = (location.hash && jQuery('.r34ics-menu a[href="' + location.hash + '"]').length > 0) ? location.hash : jQuery('.r34ics-menu a:first-of-type').attr('href');
+	if (jQuery('#r34ics_admin_wrapper').length > 0) {
+		const initial_tab = (location.hash && jQuery('.r34ics-menu a[href="' + location.hash + '"]').length > 0) ? location.hash : jQuery('.r34ics-menu a:first-of-type').attr('href');
+		if (typeof initial_tab != 'undefined') {
 			jQuery('.r34ics-menu a[href="' + initial_tab + '"]').trigger('click');
+		}
+		setTimeout(function() {
 			window.scrollTo(0,0);
-		}, 10);
+			jQuery('#r34ics_admin_wrapper').addClass('visible');
+		}, 200);
 	}
 
 });

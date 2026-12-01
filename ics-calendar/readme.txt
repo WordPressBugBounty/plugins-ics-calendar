@@ -1,11 +1,11 @@
 === ICS Calendar ===
 Contributors: room34
 Donate link: https://icscalendar.com
-Tags: calendar, Google, Microsoft, events, ICS
-Requires at least: 5.3
-Tested up to: 7.1
+Tags: Google, Microsoft, Outlook, iCloud, events
+Requires at least: 5.9
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 12.3.0
+Stable tag: 12.3.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -100,6 +100,17 @@ Our [User Guide](https://icscalendar.com/user-guide/) includes extensive documen
 The paid [ICS Calendar Pro](https://icscalendar.com) add-on includes additional layout options, tools for customizing the calendar's appearance more easily than directly editing CSS, an improved insertion tool, and more. We are also constantly adding new features and refinements to _both_ the free and paid versions. If you have suggestions for features you'd like to see or any other additional input, please let us know by following the support link on the admin page or in the [WordPress support forums](https://wordpress.org/support/plugin/ics-calendar/)! The base plugin will always be free to use.
 
 == Changelog ==
+
+= 12.3.1 - 2026.11.30 =
+
+* Admin:
+  * Added smooth loading effect and resolved issue of tabs "jumping" on page load.
+  * Fixed JavaScript error when clicking on "Support" in the admin page tab bar.
+* Basic and Week views:
+  * Removed `aria-hidden="true"` on pagination link wrapper.
+* Miscellaneous:
+  * Bumped "tested up to" version to 7.2.
+  * Bumped "requires" version to 5.9. Please note: While we are reasonably confident ICS Calendar will work with older versions of WordPress, the plugin is only regularly tested against the current available release version of WordPress (7.1 at the time of this update) and upcoming release candidates. _Due to the frequent release of important security fixes and new features, we strongly encourage you to keep your WordPress core and all plugins up-to-date!_
 
 = 12.3.0 - 2026.10.28 =
 

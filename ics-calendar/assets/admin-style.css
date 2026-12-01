@@ -43,6 +43,16 @@ will be retained permanently, so they can be used to create custom color palette
 /* Why isn't this already the default? */
 .r34ics * { box-sizing: border-box; }
 
+/* Smooth fade-in */
+#r34ics_admin_wrapper {
+	opacity: 0;
+	transition: opacity 0.25s ease;
+}
+
+#r34ics_admin_wrapper.visible {
+	opacity: 1;
+}
+
 .beta-indicator, .deprecated-indicator {
 	border-radius: 4px;
 	display: inline-block;

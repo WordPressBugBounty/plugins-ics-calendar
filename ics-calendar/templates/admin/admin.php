@@ -10,7 +10,7 @@ if (function_exists('r34ics_admin_access') && !r34ics_admin_access()) { return; 
 global $R34ICS;
 ?>
 
-<div class="wrap r34ics">
+<div class="wrap r34ics" id="r34ics_admin_wrapper">
 
 	<h2><?php echo esc_html(get_admin_page_title()); ?></h2>
 	

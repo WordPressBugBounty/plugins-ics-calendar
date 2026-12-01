@@ -82,7 +82,7 @@ else {
 		if (!empty($pagination)) {
 			ob_start();
 			?>
-			<div class="ics-calendar-paginate-wrapper" aria-hidden="true">
+			<div class="ics-calendar-paginate-wrapper">
 				<a href="#<?php echo esc_attr($ics_data['guid']); ?>" class="ics-calendar-paginate prev">&larr; <?php esc_html_e('Previous Page', 'ics-calendar'); ?></a>
 				<a href="#<?php echo esc_attr($ics_data['guid']); ?>" class="ics-calendar-paginate next"><?php esc_html_e('Next Page', 'ics-calendar'); ?> &rarr;</a>
 			</div>
