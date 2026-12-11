@@ -73,6 +73,18 @@ function r34ics_array_diagnostic_output_callback($subarr=array(), $depth=0) {
 }
 
 
+// Takes a value that might already be an array or might be a serialized array and return it as an array
+function r34ics_array_normalize($value): array {
+	if (is_array($value)) { return $value; }
+	if (is_string($value) && $value !== '') {
+		$unserialized = @unserialize($value, ['allowed_classes' => false]);
+		if (is_array($unserialized)) { return $unserialized; }
+	}
+	if (is_scalar($value)) { return [$value]; }
+	return [];
+}
+
+
 // Check for boolean values in shortcode
 function r34ics_boolean_check($val) {
 	if (is_bool($val) || $val === null) { return $val; }
